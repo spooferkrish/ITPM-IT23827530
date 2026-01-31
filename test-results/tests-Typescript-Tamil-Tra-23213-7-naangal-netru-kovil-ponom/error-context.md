@@ -1,0 +1,120 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - table [ref=e3]:
+    - rowgroup [ref=e4]:
+      - row "hello Can't Read Tamil Properly ? Click Here To Install Tamil Font . Login / Register" [ref=e5]:
+        - cell "hello" [ref=e6]
+        - cell "Can't Read Tamil Properly ? Click Here To Install Tamil Font ." [ref=e7]:
+          - text: Can't Read Tamil Properly ?
+          - link "Click Here" [ref=e8] [cursor=pointer]:
+            - /url: Fonts.aspx
+          - text: To Install Tamil Font .
+        - cell "Login / Register" [ref=e9]:
+          - table [ref=e10]:
+            - rowgroup [ref=e11]:
+              - row "Login / Register" [ref=e12]:
+                - cell [ref=e13]
+                - cell "Login / Register" [ref=e14]:
+                  - link "Login / Register" [ref=e15] [cursor=pointer]:
+                    - /url: Register.aspx
+  - table [ref=e16]:
+    - rowgroup [ref=e17]:
+      - row "Online Tamil Tools" [ref=e18]:
+        - cell "Online Tamil Tools" [ref=e19]:
+          - heading "Online Tamil Tools" [level=1] [ref=e20]
+      - row "Conversion Dictionary Tamil Search Export To Image Fonts Help FAQ" [ref=e21]:
+        - cell "Conversion Dictionary Tamil Search Export To Image Fonts Help FAQ" [ref=e22]:
+          - generic:
+            - list:
+              - listitem [ref=e23]:
+                - link "Conversion" [ref=e24] [cursor=pointer]:
+                  - /url: ./
+              - listitem [ref=e25]:
+                - link "Dictionary" [ref=e26] [cursor=pointer]:
+                  - /url: Dictionary.aspx
+              - listitem [ref=e27]:
+                - link "Tamil Search" [ref=e28] [cursor=pointer]:
+                  - /url: Search.aspx
+              - listitem [ref=e29]:
+                - link "Export To Image" [ref=e30] [cursor=pointer]:
+                  - /url: Export.aspx
+              - listitem [ref=e31]:
+                - link "Fonts" [ref=e32] [cursor=pointer]:
+                  - /url: Fonts.aspx
+              - listitem [ref=e33]:
+                - link "Help" [ref=e34] [cursor=pointer]:
+                  - /url: Comments.aspx
+              - listitem [ref=e35]:
+                - link "FAQ" [ref=e36] [cursor=pointer]:
+                  - /url: How-To-Write.aspx
+      - row "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name naangal netru kovil ponom (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Tamil font software downloads Tamil digital art prints Tamil food delivery kits Online Tamil dictionary Tamil search engine Tamil community event tickets Advertisement" [ref=e37]:
+        - cell "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name naangal netru kovil ponom (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Tamil font software downloads Tamil digital art prints Tamil food delivery kits Online Tamil dictionary Tamil search engine Tamil community event tickets Advertisement" [ref=e38]:
+          - table [ref=e39]:
+            - rowgroup [ref=e40]:
+              - row "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name naangal netru kovil ponom (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Tamil font software downloads Tamil digital art prints Tamil food delivery kits Online Tamil dictionary Tamil search engine Tamil community event tickets Advertisement" [ref=e41]:
+                - cell "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name naangal netru kovil ponom (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Tamil font software downloads Tamil digital art prints Tamil food delivery kits Online Tamil dictionary Tamil search engine Tamil community event tickets Advertisement" [ref=e42]:
+                  - table [ref=e43]:
+                    - rowgroup [ref=e44]:
+                      - row "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name naangal netru kovil ponom (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Tamil font software downloads Tamil digital art prints Tamil food delivery kits Online Tamil dictionary Tamil search engine Tamil community event tickets" [ref=e45]:
+                        - cell "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name naangal netru kovil ponom (Press Ctrl+g to toggle between English and Tamil)" [ref=e46]:
+                          - table [ref=e47]:
+                            - rowgroup [ref=e48]:
+                              - row "English To Tamil Conversion" [ref=e49]:
+                                - cell "English To Tamil Conversion" [ref=e50]:
+                                  - heading "English To Tamil Conversion" [level=1] [ref=e51]
+                              - row "Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name naangal netru kovil ponom (Press Ctrl+g to toggle between English and Tamil)" [ref=e52]:
+                                - cell "Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name naangal netru kovil ponom (Press Ctrl+g to toggle between English and Tamil)" [ref=e53]:
+                                  - table [ref=e54]:
+                                    - rowgroup [ref=e55]:
+                                      - row "Type in English and press space(add space) to get converted to tamil" [ref=e56]:
+                                        - cell "Type in English and press space(add space) to get converted to tamil" [ref=e57]
+                                      - row "Save Export" [ref=e58]:
+                                        - cell "Save Export" [ref=e59]:
+                                          - button "Save" [ref=e60]
+                                          - button "Export" [ref=e61]
+                                      - row "Do not copy paste type yourself word by word. eg:tamil blog or your name" [ref=e62]:
+                                        - cell "Do not copy paste type yourself word by word. eg:tamil blog or your name" [ref=e63]
+                                      - row "naangal netru kovil ponom" [ref=e64]:
+                                        - cell "naangal netru kovil ponom" [ref=e65]:
+                                          - textbox [active] [ref=e66]: naangal netru kovil ponom
+                                      - row "(Press Ctrl+g to toggle between English and Tamil)" [ref=e67]:
+                                        - cell "(Press Ctrl+g to toggle between English and Tamil)" [ref=e68]
+                        - cell "These are topics related to the article that might interest you Tamil font software downloads Tamil digital art prints Tamil food delivery kits Online Tamil dictionary Tamil search engine Tamil community event tickets" [ref=e69]:
+                          - insertion [ref=e70]:
+                            - generic [ref=e72]:
+                              - generic "These are topics related to the article that might interest you" [ref=e73]: Discover more
+                              - link "Tamil font software downloads" [ref=e74] [cursor=pointer]:
+                                - img [ref=e76]
+                                - text: Tamil font software downloads
+                              - link "Tamil digital art prints" [ref=e78] [cursor=pointer]:
+                                - img [ref=e80]
+                                - text: Tamil digital art prints
+                              - link "Tamil food delivery kits" [ref=e82] [cursor=pointer]:
+                                - img [ref=e84]
+                                - text: Tamil food delivery kits
+                              - link "Online Tamil dictionary" [ref=e86] [cursor=pointer]:
+                                - img [ref=e88]
+                                - text: Online Tamil dictionary
+                              - link "Tamil search engine" [ref=e90] [cursor=pointer]:
+                                - img [ref=e92]
+                                - text: Tamil search engine
+                              - link "Tamil community event tickets" [ref=e94] [cursor=pointer]:
+                                - img [ref=e96]
+                                - text: Tamil community event tickets
+                      - row "Advertisement" [ref=e98]:
+                        - cell "Advertisement" [ref=e99]:
+                          - insertion [ref=e100]:
+                            - iframe [ref=e102]:
+                              - generic [active] [ref=f3e1]:
+                                - generic [ref=f3e3]:
+                                  - link:
+                                    - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=ChbTglJJ9adCiKZurvcAPr_eZyQHJlbvwhAHc2ZOnnBTl4rGgkg4QASDXhKIMYJGB7ASgAYC_vYoDyAECqAMByAPJBKoE0gFP0FpTLGkecPpa-bqdv1Kx4mMVYjtgftb5vGnDUegqFobVOh4dOqqg9PZ8-0dz3p8T7G7PAl9a8cmP3I8c8QA24uPDnyJKWKaDK2LLo7jmHLIFhJYCI6zU0-y5_GDPMrydvNzDU75LworAzuqk8fu6Z2QXdklTNThBfwhAXWRjP3Vfh4oENXSFBhL0d8xfyA3L5TVWcaGilc3swsc5MMSQ0ZrOxuaMK1bN3758y8vfkt0JZr5DWdqU0hKD05MD3_6Di6ssz9ilRZ9N3kE0ffdAvSnABLPMkLWtBYgFwePooFWgBgKAB-jAwnWoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCC8IgGEQARifAzIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOli7jZOvhbWSA7EJ9hLvhuU5rEWACgGYCwHICwGiDAOQAQGqDQJMS8gNAeoNEwjBvpSvhbWSAxWbVQ8CHa97JhnwDQKIDgXYEwPQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo1ODUzNDc5Mzk4uhcCOAGqGBcJAAAAAADs80ASCjU4NTM0NzkzOTgYAbIYCRICkE8YAiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI0LyUr4W1kgMVm1UPAh2veyYZEAEYASAAEgJHlPD_BwE&num=1&cid=CAQSvwEA56J1ebsKoda1smu_4pJgIU_pRLX7Ve_o8O0khO6pudSJykqxugBDl5szF8mGYZ_AGLmHvxkLC6gCKTko_l_Q-3153l5YWdT6zCB7QgrHPOxrGcoQuG1IVBOB7pVG7uPj3R1P1nAuH5PYXchKSWJ2v1P5YG6NDuLkqnFjU-62g6dDrf8vG-rJPk7rTl5dzpxfvAQH3cwZ1Cvj08QdJjw_A8Zvem13sIZG-UUtDNWxALUi1etKAGGw_UZrgOyAZxgB&sig=AOD64_2MxsKJ5xSZbR_sW7C4hOcHvnj7bA&client=ca-pub-0827640844035835&rf=2&nb=2&adurl=https://www.milkmaid.lk/en/drinks/cardomen-tea%3Fgad_source%3D5%26gad_campaignid%3D22885839297%26gclid%3DEAIaIQobChMI0LyUr4W1kgMVm1UPAh2veyYZEAEYASAAEgJHlPD_BwE
+                                  - img [ref=f3e7] [cursor=pointer]
+                                  - button [ref=f3e9] [cursor=pointer]:
+                                    - img [ref=f3e10]
+                                - iframe
+      - row [ref=e103]:
+        - cell [ref=e104]
+```
